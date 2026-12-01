@@ -1,0 +1,9 @@
+{
+  "name": "Videoloja",
+  "short_name": "Videoloja",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f3fa",
+  "theme_color": "#5545c7",
+  "icons": []
+}
