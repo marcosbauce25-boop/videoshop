@@ -21,8 +21,8 @@ def detect_store(url: str):
     host = (urlparse(url).hostname or "").lower()
     if "shopee." in host:
         return "shopee"
-    if host == "meli.la" or  host.endswith(".meli.la"):
-    return "mercado_livre"
+    if host == "meli.la" or    host.endswith(".meli.la"):
+            return "mercado_livre"                         
     if "mercadolivre." in host or "mercadolibre." in host:
         return "mercado_livre"
     if "amazon." in host:
